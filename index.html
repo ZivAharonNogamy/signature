@@ -15,7 +15,7 @@ small{display:block;font-size:17px;font-weight:400;color:var(--soft);margin-top:
 .mail{background:#fff;color:#222;border:1px solid #d9d7ec;border-radius:14px;padding:18px;overflow-x:auto;margin:6px 0 20px}.ghost #v{opacity:.35}#show h3{margin:22px 0 8px}#show .mail{padding:0;margin:0}.mh{direction:rtl;background:#f3f2fa;color:#6a6890;border-bottom:1px solid #e3e1ee;border-radius:14px 14px 0 0;padding:10px 18px;font-size:15px;line-height:1.7}.mh b{color:#2b2950;font-weight:400}.mb{direction:rtl;margin:16px 18px 20px;font-size:16px}a.big{display:grid;place-items:center;text-decoration:none;font-weight:700;margin:4px 0 8px}#v{padding:0 18px 18px}#mail{user-select:none;-webkit-user-select:none}#mail.sel{user-select:text;-webkit-user-select:text}.tip{background:light-dark(#fff3c4,#4a3b00);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-weight:700}input::placeholder{text-align:right}.lv{display:flex;align-items:center;gap:14px;flex-wrap:wrap;min-height:48px;margin:6px 0 16px;font-size:17px;color:var(--soft)}.lv p{margin:0}.lv .t{font-size:17px}
 button{font:700 21px "Assistant La","Assistant He",Arial,sans-serif;cursor:pointer;border:0;color:inherit}.big{display:block;width:100%;min-height:66px;border-radius:33px;background:#53e8c8;color:#020043;font-size:25px}.big:disabled{background:var(--tint);color:var(--soft);box-shadow:inset 0 0 0 2px var(--line);cursor:default;font-size:21px}
 .t{background:none;color:var(--v);text-decoration:underline;font-weight:400;font-size:19px;min-height:48px;padding:6px 0}.t:disabled{opacity:.5}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:22px}.pick{width:100%;background:var(--field);border:3px solid var(--line);border-radius:16px;padding:10px 10px 12px}.pick svg,.do svg{display:block;width:100%;height:auto}.pick span{display:block;margin-top:8px}.pick[aria-pressed=true]{border-color:var(--v);box-shadow:0 0 0 3px var(--v)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:22px}.pick{width:100%;background:var(--field);border:3px solid var(--line);border-radius:16px;padding:10px 10px 12px}.pick svg,.do svg{display:block;width:100%;height:auto}@media(max-width:520px){#v{zoom:.74}}.pick em{font-style:normal;color:var(--v);white-space:nowrap}.pick span{display:block;margin-top:8px}.pick[aria-pressed=true]{border-color:var(--v);box-shadow:0 0 0 3px var(--v)}
 .do{list-style:none;padding:0;margin:0;display:grid;gap:26px}.do b{display:block;font-size:23px;line-height:1.25;margin-bottom:8px}.do svg{max-width:520px}.do i{font-style:normal;font-size:16px;color:var(--soft);display:block;direction:ltr;text-align:right;margin-top:4px}
 .ok{background:var(--tint);border-radius:12px;padding:12px 16px;font-weight:700;margin:0 0 22px}details{margin-top:18px}summary{cursor:pointer;font-size:19px;padding:10px 0;color:var(--v);text-decoration:underline}.help p{margin:0 0 8px}.help h3{font-size:21px;margin:18px 0 6px}
 #pre .ph{display:none}@media(hover:none) and (pointer:coarse){#pre .ph{display:block}#pre .pc{display:none}}
@@ -34,11 +34,11 @@ button{font:700 21px "Assistant La","Assistant He",Arial,sans-serif;cursor:point
 <label>‏תפקיד שני<input id="r2" dir="ltr" placeholder="Team Lead" maxlength="44"></label>
 <label>‏השם שמופיע בתוך הלוגו<input id="short" dir="ltr" placeholder="Shiran" maxlength="16"><small id="shortH" class="bad" hidden></small></label>
 <label>‏טלפון במשרד<input id="phone" dir="ltr" value="+972-3-5502202"></label><label>‏אתר החברה<input id="site" dir="ltr" value="https://www.nogamy.co.il/"></label><label>‏לינקדאין של החברה<input id="linkedin" dir="ltr" value="https://www.linkedin.com/company/nogamy/"></label></details></form></section>
-<section id="s2" hidden><div id="ask"><h2>‏איך נראה אצלך אאוטלוק?</h2><div class="two"><button class="pick" id="kc" aria-pressed="false"><svg></svg><span>‏בלי גלגל שיניים למעלה</span></button><button class="pick" id="kn" aria-pressed="false"><svg></svg><span>‏עם גלגל שיניים למעלה</span></button></div></div><h2 id="macT" hidden>‏החתימה מוכנה להעתקה</h2>
+<section id="s2" hidden><div id="ask"><h2>‏איפה פותחים אצלך את המייל?</h2><div class="two"><button class="pick" id="kc" aria-pressed="false"><svg></svg><span>‏בתוכנה, ויש למעלה <em>‏שליחה/קבלה</em></span></button><button class="pick" id="kn" aria-pressed="false"><svg></svg><span>‏בתוכנה, ואין <em>‏שליחה/קבלה</em></span></button><button class="pick" id="kw" aria-pressed="false"><svg></svg><span>‏בדפדפן, כרום או אדג'</span></button></div></div><h2 id="macT" hidden>‏החתימה מוכנה להעתקה</h2>
 <button class="big" id="go" disabled></button><div id="cp" hidden><h2>‏פותחים ומעתיקים</h2><ol class="do" id="cpDo"></ol><button class="big" id="cpNext" style="margin-top:26px">‏העתקתי, ממשיכים</button></div><p id="msg" role="status"></p><button class="t" id="back2">‏חזרה</button></section>
 <section id="s3" hidden><h2>‏מדביקים באאוטלוק</h2><p class="ok" id="okT"></p><ol class="do" id="do"></ol>
 <p class="ok" style="margin-top:26px">‏זהו. שלחו לעצמכם מייל, והלוגו יהפוך לשם שלכם.</p>
-<details class="help" id="help"><summary>‏לא הצליח?</summary><div id="other"><h3>‏אאוטלוק נראה אחרת מהציורים</h3><p>‏חוזרים אחורה ובוחרים את התמונה השנייה.</p><button class="t" data-to="2">‏חזרה לבחירה</button></div>
+<details class="help" id="help"><summary>‏לא הצליח?</summary><div id="nw"><h3>‏הכפתור "שמור" אפור</h3><p>‏חסר שם לחתימה, במספר 2.</p><h3>‏החתימה לא מופיעה במייל חדש</h3><p>‏צריך לסמן את שתי התיבות, במספר 4.</p></div><div id="other"><h3>‏המסך נראה אחרת מהציורים</h3><p>‏חוזרים ובוחרים תמונה אחרת.</p><button class="t" data-to="2">‏חזרה לבחירה</button></div>
 <h3>‏הטקסט הופיע, אבל הלוגו לא</h3><p id="droid" hidden>‏בחלק מהטלפונים אאוטלוק מציג רק את הפרטים, וזה בסדר. במחשב הלוגו יופיע ויזוז.</p><p id="pcl">‏שומרים את הלוגו במחשב. בחתימה מוחקים את הריבוע הריק, לוחצים על סמל התמונה ובוחרים את הלוגו ששמרתם.</p><button class="t" id="dl">‏שמירת הלוגו</button>
 <h3>‏הסמלים הקטנים חסרים</h3><p>‏אפשר להסתדר בלעדיהם. מי שרוצה מוסיף אותם באותה דרך.</p><button class="t" id="d1">‏סמל האתר</button> <button class="t" id="d2">‏סמל לינקדאין</button>
 <h3>‏עדיין לא עובד</h3><p>‏כתבו למי ששלח לכם את הדף, ונסתדר יחד.</p></details>
@@ -70,9 +70,9 @@ function Engine(env,S,opt){                      // env:{canvas(w,h),Path2D}, S:
   return{w:Math.max(8.54,x-3.6),items,u}}
  const draw=(c,sh)=>{for(const i of sh.items){c.save();c.translate(i.x,0);c.fillStyle=i.c;c.fill(i.p,'evenodd');c.restore()}};
  const hit=(sh,x,y)=>{let col=null;for(const i of sh.items)if(probe.isPointInPath(i.p,x-i.x,y,'evenodd'))col=i.c;return col};
- function wordmark(c,cx,y,width,cols,tag,ink){
+ function wordmark(c,cx,y,width,cols,tag,ink,lit){
   const k=width/140.39;c.save();c.translate(cx-width/2,y);c.scale(k,k);c.translate(-41.457,0);c.fillStyle=ink||COL.white;c.fill(word,'evenodd');
-  if(tag){c.translate(3.04,0);[the,data,people].forEach((p,i)=>{c.fillStyle=cols[i];c.fill(p,'evenodd')})}c.restore()}
+  if(tag){c.translate(3.04,0);[the,data,people].forEach((p,i)=>{c.fillStyle=cols[i];c.fill(p,'evenodd');if(i===2&&lit){c.strokeStyle=cols[i];c.lineJoin='round';c.lineWidth=.6*lit;c.stroke(p)}})}c.restore()}
  const WW=[COL.white,COL.white,COL.white];
  const rrect=(c,x,y,w,h,r)=>{r=Math.min(r,w/2,h/2);c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()};
  function frame(w,h,s,bg,fn,rim){const cv=env.canvas(Math.round(w*s),Math.round(h*s)),c=cv.getContext('2d',{willReadFrequently:true});c.scale(s,s);
@@ -84,7 +84,7 @@ function Engine(env,S,opt){                      // env:{canvas(w,h),Path2D}, S:
   for(let i=0;i<k.length;i++)d[i*4+3]=k[i]?255:0;return im}
 
  /* ---------- option 1: one 3-D point cloud, two faces ---------- */
- const PITCH=LIGHT?4.6:3.7,AW=LIGHT?184:212,AH=LIGHT?138:150,CY=LIGHT?44:51,NMAX=LIGHT?150:180,BG=LIGHT?COL.white:COL.panel,TXT=LIGHT?COL.navy:COL.white,FAR=LIGHT?'#7b79a3':COL.dim,HI=LIGHT?COL.violet:COL.mint;
+ const PITCH=LIGHT?4.6:3.7,AW=LIGHT?184:212,AH=LIGHT?138:150,CY=LIGHT?44:51,NMAX=LIGHT?150:180,BG=LIGHT?COL.white:COL.panel,TXT=LIGHT?COL.navy:COL.white,FAR=LIGHT?'#7b79a3':COL.dim,HI=LIGHT?COL.cyan:COL.mint;
  function cloud(name){
   const nm=nameShape(name),k0=74/35.8,k1=Math.min(74*.93/35.8,NMAX/nm.w),step=PITCH/k0,fine=Math.min(1,Math.max(.62,k1/(74*.93/35.8)));
   const r=rng(7),pts=[],rs=step*fine;                                   // long names get smaller, denser dots
@@ -107,7 +107,7 @@ function Engine(env,S,opt){                      // env:{canvas(w,h),Path2D}, S:
      const snap=v=>Math.round(v*s)/s,dots=()=>{for(const[z,X,Y,f,col]of L){const r=LIGHT?r0*(1-q)+r1*q*(m<.08?1:z<-12?1.12:z<14?1:.86):(r0*(1-q)+r1*q)*(1+(f-1)*2);c.fillStyle=m<.08||z<(LIGHT?14:8)?col:LIGHT?mix(BG,col,.5):mix(BG,col,z<34?.72:.5);c.beginPath();LIGHT?c.arc(snap(X),snap(Y),snap(r*2)/2,0,6.2832):c.arc(X,Y,r,0,6.2832);c.fill()}};
      if(q<1)for(const u of sh.u){c.save();place();c.translate(u.x,0);c.clip(u.p,'evenodd');c.translate(-u.x,0);c.scale(1/k,1/k);c.translate(-(cx-sh.w/2*k),-(cy-17.9*k));dots();c.restore()}
      else dots()}
-   wordmark(c,cx,CY+55,132,[mix(TXT,FAR,tag),mix(TXT,FAR,tag),mix(TXT,HI,tag)],true,TXT)},q<=0)}
+   wordmark(c,cx,CY+55,132,[mix(TXT,FAR,tag),mix(TXT,FAR,tag),mix(TXT,HI,tag)],true,TXT,LIGHT?tag:0)},q<=0)}
  async function framesA(name,s,tick){const cl=cloud(name),F=[],T=[];let n=0;
   const add=async(ms,...a)=>{F.push(sceneA(cl,a[0],a[1],a[2],s));T.push(ms);if(++n%4===0){tick&&tick(n/(LIGHT?41:53));await pause()}};
   if(LIGHT){                                                              // only the idea itself: logo, data points, name, and back
@@ -204,6 +204,7 @@ root.NogamySig={Engine,gif,COL};
 (function(root){'use strict';
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tel=s=>'tel:'+String(s).replace(/[^\d+]/g,''), web=u=>{u=String(u||'').trim();return/^https?:\/\/\S+$/i.test(u)?u:/^[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(u)?'https://'+u:''};
+const BAR='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAkAAAGGAQMAAACTzjnqAAAAA1BMVEVT6MjKmJ5VAAAAEklEQVR42mNgGAWjYBSMgsECAASSAAEKgrlLAAAAAElFTkSuQmCC'; // a picture: dark mode recolours a cell border
 const F="font-family:Aptos,Calibri,Arial,sans-serif;";
 function sigHTML(p,img){                       // p: name, roles[], phone, mobile, site, linkedin   img: src,w,h,icons{site,linkedin}
  const line=(h,st)=>`<div style="margin:0;padding:0;white-space:nowrap;${F}${st}">${h}</div>`;   // one cell, plain lines: nothing nested for Word to misread
@@ -214,8 +215,8 @@ function sigHTML(p,img){                       // p: name, roles[], phone, mobil
  return `<table role="presentation" dir="ltr" width="100%" border="0" cellspacing="0" cellpadding="0" style="width:100%;direction:ltr;text-align:left;border-collapse:collapse;direction:ltr;text-align:left;">
 <tr>
 <td width="${img.w}" valign="middle" style="width:${img.w}px;padding:0;">${web(p.site)?`<a href="${esc(web(p.site))}" style="text-decoration:none;">${pic}</a>`:pic}</td>
-<td width="18" style="width:18px;padding:0;font-size:1px;line-height:1px;">&nbsp;</td>
-<td width="210" valign="middle" nowrap style="padding:0 0 0 16px;border-left:3px solid #53e8c8;">
+<td width="3" valign="middle" style="width:3px;padding:0;"><img src="${BAR}" width="3" height="130" border="0" alt="" style="display:block;width:3px;height:130px;border:0;"></td>
+<td width="241" valign="middle" nowrap style="padding:0 0 0 31px;">
 ${line(`<b>${esc(p.name)}</b>`,'font-size:14pt;line-height:18pt;color:#020043;')}
 ${p.roles.filter(Boolean).map(r=>line(esc(r),'font-size:10.5pt;line-height:15pt;color:#3f3d6b;')).join('\n')}
 ${line('&nbsp;','font-size:5pt;line-height:7pt;')}
@@ -282,8 +283,9 @@ const sig=(x,y)=>r(x,y,56,38,'#fff',{r:5,s:'#e3e1ee'})+`<path d="M${x+21} ${y+28
 const gear=(x,y,s=1,c='#2b2950')=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${c}">${[0,45,90,135].map(a=>`<rect x="-2.6" y="-11" width="5.2" height="22" rx="1.5" transform="rotate(${a})"/>`).join('')}<circle r="7.6"/><circle r="3.4" fill="#fff"/></g>`;
 const win=(h,body,bar='#e9e7f4',label)=>`<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="${label}" font-family="Assistant La,Assistant He,Arial,sans-serif">${r(1,1,W-2,h-2,'#fff',{r:10,s:'#8d8ab0'})}<path d="M2 28V11a9 9 0 0 1 9-9h${W-22}a9 9 0 0 1 9 9v17z" fill="${bar}"/>${body}</svg>`;
 root.PICS=C=>{const copy=C,ctl=copy[0];return{
- classic:win(150,t(W/2,20,'Outlook',{c:'#fff',b:1,l:1})+r(2,28,W-4,58,'#f1f0f7',{r:0})+t(312,46,'קובץ',{b:1})+t(272,46,'בית')+t(218,46,'שליחה')+t(166,46,'תצוגה')+[300,262,224,186,148,110,72,34].map(x=>r(x-12,56,24,22,'#c9c6e0')).join('')+bars(326,100,[90,70,84],'#d5d3e6')+bars(210,100,[190,170,120]),'#1f4e9c','ציור של אאוטלוק עם הרבה כפתורים למעלה'),
- fresh:win(150,t(W/2,20,'Outlook',{b:1,l:1})+gear(28,15,.85)+ring(12,-1+3,33,27)+r(2,28,W-4,28,'#f7f6fc',{r:0})+[300,258,216].map(x=>r(x-16,36,32,12,'#d5d3e6',{r:6})).join('')+bars(326,72,[90,70,84,60])+bars(210,72,[190,170,120,150]),'#dfeafa','ציור של אאוטלוק עם גלגל שיניים למעלה'),
+ classic:win(150,t(W/2,20,'Outlook',{c:'#fff',b:1,l:1})+r(2,28,W-4,58,'#f1f0f7',{r:0})+t(312,46,'קובץ',{b:1})+t(272,46,'בית')+t(208,46,'‏שליחה/קבלה',{b:1})+ring(162,31,92,22)+t(134,46,'‏תצוגה')+[300,262,224,186,148,110,72,34].map(x=>r(x-12,56,24,22,'#c9c6e0')).join('')+bars(326,100,[90,70,84],'#d5d3e6')+bars(210,100,[190,170,120]),'#1f4e9c','‏ציור של תוכנת אאוטלוק עם שליחה/קבלה למעלה'),
+ fresh:win(150,t(W/2,20,'Outlook',{b:1,l:1})+r(2,28,W-4,58,'#f7f6fc',{r:0})+t(312,46,'‏קובץ',{b:1})+t(276,46,'‏בית')+t(232,46,'‏תצוגה')+t(186,46,'‏עזרה')+[300,262,224,186,148,110,72,34].map(x=>r(x-12,56,24,22,'#dcdaf0')).join('')+bars(326,100,[90,70,84],'#d5d3e6')+bars(210,100,[190,170,120]),'#dfeafa','‏ציור של תוכנת אאוטלוק בלי שליחה/קבלה למעלה'),
+ web:win(150,r(248,7,78,21,'#fff',{r:7})+t(287,22,'Outlook',{b:1,l:1,z:12})+r(2,28,W-4,28,'#fff',{r:0})+r(36,33,268,18,'#e9e7f4',{r:9})+t(W/2,46,'outlook.office.com',{l:1,z:12})+ring(31,30,278,24)+bars(326,76,[90,70,84,60])+bars(210,76,[190,170,120,150]),'#c9c6e0','‏ציור של דפדפן עם שורת כתובת'),
  n1:win(120,t(W/2,20,'Outlook',{b:1,l:1})+gear(32,56,1.35)+ring(10,34,44,44)+bars(320,46,[150,120,90,130]),'#dfeafa','ציור: גלגל השיניים בפינה למעלה'),
  n2:win(150,t(W/2,20,'הגדרות',{b:1})+r(228,28,110,120,'#f1f0f7',{r:0})+t(284,60,'‏חשבון',{z:16})+ring(238,40,90,32,1)+t(170,60,'חתימות',{z:16})+ring(126,40,88,32,2)+bars(216,92,[180,150,110]),'#dfeafa','ציור: בהגדרות לוחצים על חשבון ואז על חתימות'),
  n3:win(300,t(W/2,20,'‏חתימות',{b:1})+r(16,38,124,28,'#7a3df5',{r:5})+t(78,57,'‏הוספת חתימה +',{c:'#fff',b:1})+ring(11,33,134,38,1)+r(16,86,308,30,'#fff',{s:'#8d8ab0'})+t(268,106,'‏שם: נוגמי')+ring(11,81,318,40,2)+r(16,132,308,76,'#fff',{s:'#8d8ab0'})+sig(22,150)+keys(250,170,[ctl,'V'])+ring(11,127,318,86,3)+[304,150].map(x=>r(x,224,17,17,'#7a3df5',{r:3})+`<path d="M${x+4} 233l4 4 6-8" fill="none" stroke="#fff" stroke-width="2.4"/>`).join('')+t(298,238,'‏הודעות חדשות',{z:13,a:'start'})+t(144,238,'‏תשובות והעברות',{z:13,a:'start'})+ring(11,217,318,32,4)+r(16,262,72,26,'#7a3df5',{r:5})+t(52,280,'‏שמור',{c:'#fff',b:1})+ring(11,257,82,36,5),'#dfeafa','‏ציור: הוספת חתימה, שם, הדבקה, סימון שתי התיבות, שמור'),
@@ -322,8 +324,8 @@ for(const t of['click','contextmenu','dragstart'])$('mail').addEventListener(t,t
 document.addEventListener('copy',e=>{const s=getSelection();if(step<3&&(s.isCollapsed&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)||s.containsNode($('v'),true)))tip(e)});
 // a fresh copy each time, so the show starts from its first moment
 const play=p=>{if(bu)URL.revokeObjectURL(bu);bu=URL.createObjectURL(new Blob([cache.sharp],{type:'image/gif'}));draw(p,bu)};
-function paint(){$('showT').textContent=$('name').value.trim()?'‏כך זה ייראה במייל שלך':'‏דוגמה: כך זה נראה אצל שירן';if(!$('name').value.trim()!==demoTip)$('tip').hidden=true;$('again').hidden=!cur;$('live').textContent=cur?'‏זו החתימה שלך, עם אותה תנועה':$('next').disabled?$('name').value.trim()?'‏ממלאים את הפרטים, והחתימה תזוז כאן עם השם שלך':'‏זו דוגמה. כותבים את הפרטים, והחתימה שלך תופיע כאן':`‏האנימציה שלך מתכוננת... ${pct}%`;const g=$('go');if(!kind){g.disabled=true;g.textContent='‏בוחרים תמונה למעלה'}else if(!cur){g.disabled=true;g.textContent=`‏הלוגו שלך מתכונן... ${pct}%`}else{g.disabled=false;g.textContent=kind==='classic'?'‏פתיחת החתימה שלי':'‏העתקת החתימה שלי'}
- $('kc').setAttribute('aria-pressed',kind==='classic');$('kn').setAttribute('aria-pressed',kind==='new')}
+function paint(){$('showT').textContent=$('name').value.trim()?'‏כך זה ייראה במייל שלך':'‏דוגמה: כך זה נראה אצל שירן';if(!$('name').value.trim()!==demoTip)$('tip').hidden=true;$('again').hidden=!cur;$('live').textContent=cur?'‏זו החתימה שלך, עם אותה תנועה':$('next').disabled?$('name').value.trim()?'‏ממלאים את הפרטים, והחתימה תזוז כאן עם השם שלך':'‏זו דוגמה. כותבים את הפרטים, והחתימה שלך תופיע כאן':`‏האנימציה שלך מתכוננת... ${pct}%`;const g=$('go');if(!kind){g.disabled=true;g.textContent='‏בוחרים תמונה למעלה'}else if(!cur){g.disabled=true;g.textContent=`‏הלוגו שלך מתכונן... ${pct}%`}else{g.disabled=false;g.textContent='‏העתקת החתימה שלי'}
+ $('kc').setAttribute('aria-pressed',kind==='classic');$('kn').setAttribute('aria-pressed',kind==='new');$('kw').setAttribute('aria-pressed',kind==='web');g.hidden=!kind||!$('cp').hidden}
 function draw(p,src){$('v').innerHTML=Sig.sigHTML(p,{src,w:184,h:138,icons:IU})}
 function changed(){const id=++run;clearTimeout(timer);const m=check(),p=person();lock();$('next').disabled=!!m;$('next').textContent=m||'‏הבא';$('mail').classList.toggle('ghost',!!m&&!!p.name);
  if(m&&!p.name){demo();return}
@@ -339,18 +341,18 @@ async function build(id,a){try{const st=(x,y)=>v=>{if(id===run){pct=Math.round(1
  catch(e){if(id===run)$('msg').textContent='‏משהו נתקע. סגרו את הדף, פתחו אותו שוב ונסו עוד פעם.'}}
 const L=(pic,cap,en)=>`<li><b>${cap}</b>${P[pic]}${en?`<i>${en}</i>`:''}</li>`;
 const COPY=()=>L('c0','‏לוחצים על המסמך שנשמר, למעלה בדפדפן')+L('c1','‏במסמך לוחצים Ctrl+A, ואז Ctrl+C')+'<li>אם יש למעלה פס צהוב, קודם לוחצים בו על "אפשר עריכה".<i>Enable Editing</i></li>';
+const WEB=n=>`<li><b>1. לוחצים כאן</b><a class="big go" target="_blank" rel="noopener" href="https://outlook.cloud.microsoft/mail/options/accounts-category/signatures-subcategory">‏פתיחת מסך החתימות</a>${n?`<small>${n}</small>`:''}</li>`+L('n3','2. במסך שנפתח, לפי המספרים','Add signature, name, Ctrl+V, check both, Save');
 const DO={classic:()=>L('c2','‏פותחים מייל חדש, לוחצים על חתימה ואז על חתימות','New Email, Signature, Signatures')+L('c4','‏לפי סדר המספרים. ב-1 נותנים שם כלשהו, וב-3 בוחרים את אותו השם','New, Ctrl+V, New messages, OK'),
- new:()=>`<li><b>1. פותחים את מסך החתימות</b><a class="big go" target="_blank" rel="noopener" href="https://outlook.cloud.microsoft/mail/options/accounts-category/signatures-subcategory">‏פתיחת אאוטלוק</a><small>‏הוא נפתח בדפדפן, ואולי צריך להתחבר עם המייל של נוגמי.</small><details><summary>‏עובדים עם האפליקציה במחשב?</summary><ol class="do">`+L('n1','‏באפליקציה לוחצים על גלגל השיניים','Settings')+L('n2','‏חשבון, ואז חתימות','Account, Signatures')+`</ol></details></li>`+L('n3','2. במסך שנפתח, לפי המספרים','Add signature, name, Ctrl+V, set as default, Save')+'<li><b>‏חשוב לסמן את שתי התיבות ב-4</b>‏בלי זה החתימה נשמרת, אבל לא מופיעה במיילים.</li><li><b>‏הכפתור "שמור" אפור?</b>‏חסר שם לחתימה, ב-2.</li><li><b>‏הלוגו לא הופיע אחרי ההדבקה?</b>‏יש גרסאות של אאוטלוק שמוחקות אותו. שומרים את הלוגו, לוחצים בחתימה על סמל התמונה, ובוחרים את הקובץ ששמרתם. ואז שוב שמירה.<br><button type="button" class="t" id="dl2">‏שמירת הלוגו</button></li>',
+ new:()=>WEB('‏זה נפתח בדפדפן, והחתימה תופיע גם באפליקציה'),web:()=>WEB(''),
  phone:()=>L('p1','‏באפליקציית אאוטלוק לוחצים על העיגול שלך, ואז על גלגל השיניים','Settings')+L('p2','‏נכנסים לחתימה, מוחקים מה שכתוב, לוחצים לחיצה ארוכה ומדביקים','Signature, Paste'),
  mac:()=>L('m1','‏בתפריט Outlook: הגדרות, ואז חתימות','Outlook, Settings, Signatures')+L('m2','‏לוחצים על פלוס ומדביקים','Cmd+V')};
-const cp=v=>{$('show').hidden=v;$('cp').hidden=!v;$('go').hidden=v;$('ask').hidden=v||ONE;$('macT').hidden=!ONE};
-function go(n){step=n;cp(false);for(const i of[1,2,3])$('s'+i).hidden=i!==n;[...$('p').children].forEach((e,i)=>e.classList.toggle('on',i<n));$('msg').textContent='';if(n===3){$('do').innerHTML=DO[kind]();if($('dl2'))$('dl2').onclick=()=>$('dl').click()}
- try{scrollTo(0,0)}catch(e){}if(n<3){n===1?$('next').before($('show')):$('s2').prepend($('show'));if(cur)play(cur.p)}const h=$('s'+n).querySelector('h2:not([hidden])');if(h&&n>1){h.tabIndex=-1;h.style.outline='none';h.focus({preventScroll:true})}}
+const cp=v=>{$('show').hidden=v;$('cp').hidden=!v;$('go').hidden=v||!kind;$('ask').hidden=v||ONE;$('macT').hidden=!ONE};
+function go(n){step=n;cp(false);for(const i of[1,2,3])$('s'+i).hidden=i!==n;[...$('p').children].forEach((e,i)=>e.classList.toggle('on',i<n));$('msg').textContent='';if(n===3){$('do').innerHTML=DO[kind]();$('nw').hidden=kind!=='new'&&kind!=='web';}
+ try{scrollTo(0,0)}catch(e){}if(n<3){n===1?$('next').before($('show')):$('back2').before($('show'));if(cur)play(cur.p)}const h=$('s'+n).querySelector('h2:not([hidden])');if(h&&n>1){h.tabIndex=-1;h.style.outline='none';h.focus({preventScroll:true})}}
 $('again').onclick=()=>cur&&play(cur.p);$('cpNext').onclick=()=>go(3);$('back2').onclick=()=>$('cp').hidden?go(1):cp(false);for(const b of document.querySelectorAll('[data-to]'))b.onclick=()=>go(+b.dataset.to);
-$('kc').innerHTML=P.classic+$('kc').querySelector('span').outerHTML;$('kn').innerHTML=P.fresh+$('kn').querySelector('span').outerHTML;
-$('kc').onclick=()=>{kind='classic';paint()};$('kn').onclick=()=>{kind='new';paint()};
+$('kc').innerHTML=P.classic+$('kc').querySelector('span').outerHTML;$('kn').innerHTML=P.fresh+$('kn').querySelector('span').outerHTML;$('kw').innerHTML=P.web+$('kw').querySelector('span').outerHTML;
+for(const[i,k]of[['kc','classic'],['kn','new'],['kw','web']])$(i).onclick=()=>{kind=k;paint();if(cur)$('go').click()};
 $('go').onclick=async()=>{const c=cur;if(!c||!kind)return;
- if(kind==='classic'){save(makeDocx(Sig,makeZip,c.p,c.sharp,IB),`Nogamy-${slug(plain(c.p.name))}.docx`,'application/vnd.openxmlformats-officedocument.wordprocessingml.document');$('cpDo').innerHTML=COPY();cp(true);$('okT').textContent='‏החתימה הועתקה. רק נשאר להדביק.';try{scrollTo(0,0)}catch(e){}return}
  try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([Sig.sigHTML(c.p,{src:c.uri,w:184,h:138,icons:IU})],{type:'text/html'}),'text/plain':new Blob([Sig.text(c.p)],{type:'text/plain'})})]);go(3);$('okT').textContent='‏החתימה הועתקה. רק נשאר להדביק.'}
  catch(e){go(1);draw(c.p,c.uri);$('mail').classList.add('sel');const r=document.createRange();r.selectNodeContents($('v'));const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(x){}$('mail').classList.remove('sel');
   if(ok){go(3);$('okT').textContent='‏החתימה הועתקה. רק נשאר להדביק.'}else{go(2);$('msg').textContent='‏ההעתקה נחסמה. פתחו את הדף ב-Edge או ב-Chrome ונסו שוב.'}}};
