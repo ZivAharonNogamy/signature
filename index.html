@@ -21,31 +21,41 @@ button{font:700 21px "Assistant La","Assistant He",Arial,sans-serif;cursor:point
 #pre .ph{display:none}@media(hover:none) and (pointer:coarse){#pre .ph{display:block}#pre .pc{display:none}}
 @media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}h2{font-size:27px}}
 #demo{margin:0 0 30px;background:var(--tint);border-radius:18px;padding:14px}#demo h3{font-size:19px;margin:0;line-height:1.3}#demo .dh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}#demo .dp{font-size:17px;min-height:36px;padding:2px 0;white-space:nowrap}#demo .ds{display:block;width:100%;max-width:440px;margin:auto;height:auto;pointer-events:none;user-select:none;font-family:"Assistant La","Assistant He",Arial,sans-serif}#demo .dc{font-weight:700;font-size:20px;line-height:1.3;min-height:2.6em;margin:10px 0 8px}#demo .db{display:flex;gap:6px}#demo .db i{flex:1;height:5px;border-radius:3px;background:var(--line);opacity:.35}#demo .db i.on{background:var(--v);opacity:1}.ds .off{opacity:0}.ds g[id]{transition:opacity .2s}.ds #cu{transition:transform .65s cubic-bezier(.4,0,.2,1)}.ds #rp{opacity:0}.ds #rp.hit{animation:hit .5s ease-out}@keyframes hit{0%{opacity:1;r:5px}100%{opacity:0;r:24px}}
-@media(min-width:1040px){header>*{max-width:1120px}main{max-width:1160px;display:grid;grid-template-columns:minmax(0,1fr) 420px;column-gap:48px;align-items:start}main>*{grid-column:1}#demo{grid-column:2;grid-row:1/span 9;position:sticky;top:20px;margin:0}}
-</style></head><body>
-<header><h1>‏החתימה שלי בנוגמי</h1><ol class="p" id="p"><li class="on">‏כותבים</li><li>‏מדביקים</li></ol></header>
+.top{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;margin:0 auto 16px}.top h1{margin:0;flex:1 1 auto}#logo{display:block;height:44px;width:auto}.th{display:flex;border:1.5px solid #6b67a3;border-radius:20px;padding:3px;gap:2px}.th button{display:flex;align-items:center;gap:6px;background:none;color:#c3c0e6;font-size:16px;font-weight:400;line-height:1;min-height:32px;padding:0 12px;border-radius:16px}.th svg{width:16px;height:16px}.th button:hover{color:#fff}.th button[aria-pressed=true]{background:#53e8c8;color:#020043;font-weight:700}
+@media(max-width:640px){.top{justify-content:space-between}.top h1{order:3;flex-basis:100%}#logo{height:36px}.th button{min-height:36px}}
+@media(max-width:440px){.th span{display:none}.th svg{width:19px;height:19px}}
+.cta .big{font-size:22px}#re{margin-inline-end:26px}
+@media(min-width:760px){header{padding:14px 20px 10px}.top{margin-bottom:12px}main{padding:20px 20px 24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:28px;align-items:start;max-width:1160px}header>*{max-width:1120px}main>*{grid-column:1}#demo{grid-column:2;grid-row:1/span 9;position:sticky;top:20px;margin:0}
+h2{font-size:28px;margin-bottom:10px}label{margin-bottom:12px}#show h3{margin:4px 0 6px;font-size:20px}.mh br{display:none}.mh b:first-of-type{margin-left:18px}.mh{padding:5px 18px}.mb{margin:10px 18px 0}#mail #v{padding-top:8px;padding-bottom:10px}.lv{min-height:0}.lv p{margin:4px 0}.lv .t{min-height:32px;padding:0}#f details{margin-top:4px}#f summary{padding:4px 0}
+#s2 .ok{padding:9px 16px;margin-bottom:14px}#okT.ok{font-size:1.05em}#resT{display:none}}
+@media(min-width:1040px){main{grid-template-columns:minmax(0,1fr) 420px;column-gap:48px}.flds{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.cta{padding-top:34px}.cta .big{min-height:56px;border-radius:28px}
+#res:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);column-gap:26px;align-items:start;grid-template-rows:auto auto auto auto 1fr}#res>*{grid-column:1}#do{display:contents}#do li{grid-column:1;margin-bottom:14px}#do li:nth-child(2){grid-column:2;grid-row:1/span 5;margin:0}#do b{font-size:20px}#res .go{font-size:20px;min-height:56px;line-height:1.2;display:flex;align-items:center;justify-content:center;text-align:center}#res .ok{margin:0 0 8px!important;font-size:18px}#res .help{margin-top:4px}}
+@media(min-width:760px) and (max-height:760px){.mh,.mb{display:none}#mail #v{padding-top:12px}#logo{height:38px}#demo .dc{min-height:1.3em;margin:8px 0 6px}}
+@media(min-width:1040px) and (max-height:680px){header{padding:9px 20px 6px}.top{margin-bottom:8px}#logo{height:34px}.top h1{font-size:24px}main{padding-top:14px}#s1 h2{font-size:24px;margin-bottom:4px}label{margin-bottom:6px}.flds input,.cta .big{min-height:48px}.p li{font-size:15px;padding-top:2px}#do li:nth-child(2) svg{max-width:360px}#show h3{font-size:18px;margin:2px 0 4px}#mail #v{padding-top:4px;padding-bottom:4px}}
+</style><script>try{const t=localStorage.getItem("theme");if(/^(light|dark)$/.test(t))document.documentElement.style.colorScheme=t}catch(e){}</script></head><body>
+<header><div class="top"><svg id="logo" role="img" aria-label="Nogamy, The Data People"></svg><h1>‏החתימה שלי בנוגמי</h1><div class="th" role="group" aria-label="תצוגה"><button type="button" data-th="light" aria-label="תצוגה בהירה"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>‏בהיר</span></button><button type="button" data-th="dark" aria-label="תצוגה כהה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.8 8.8 0 0 1 9.4 3.5a8.8 8.8 0 1 0 11.1 11.1z" fill="currentColor"/></svg><span>‏כהה</span></button></div></div><ol class="p" id="p"><li class="on">‏כותבים</li><li>‏מדביקים</li></ol></header>
 <main><p class="ok" id="phone_" hidden>‏בטלפון יש חתימה נפרדת. כדי שהיא תופיע גם במחשב, פותחים את הדף גם שם.</p>
 <div id="pre"><div class="pc"><h2>‏עוד צעד קטן</h2><p>‏הדף פתוח עכשיו בתצוגה מקדימה, והיא לא מספיקה.</p><p><b>‏לוחצים למעלה על "הורדה", ואז על הקובץ שירד.</b></p><p dir="ltr" style="text-align:right">Download</p></div><div class="ph"><h2>‏החתימה החדשה מחכה לך במחשב</h2><p>‏בטלפון הזה הדף מוצג רק בתצוגה מקדימה, ולכן מתחילים במחשב.</p><p><b>‏1. במחשב: פותחים את אותו מייל, לוחצים על הקובץ המצורף ומכינים את החתימה.</b></p><p><b>‏2. רוצים אותה גם בטלפון? שולחים לעצמכם מייל מהמחשב, מעתיקים ממנו בטלפון את החתימה, ומדביקים באאוטלוק: הגדרות, חתימה.</b></p><p dir="ltr" style="text-align:right">Settings, Signature</p></div></div>
 <aside id="demo" aria-label="הדגמה של השלבים" hidden><div class="dh"><h3>‏הדגמה: כל השלבים</h3><button type="button" class="t dp"></button></div><svg class="ds" viewBox="0 0 340 240" aria-hidden="true"></svg><p class="dc"></p><div class="db" aria-hidden="true"></div></aside>
 <section id="s1" hidden><h2>‏כותבים את הפרטים, באנגלית</h2><form id="f" autocomplete="off">
-<label>‏השם שלי<input id="name" dir="ltr" placeholder="כאן כותבים את השם" maxlength="40"><small id="nameH" class="bad" role="status" hidden></small></label>
+<div class="flds"><label>‏השם שלי<input id="name" dir="ltr" placeholder="כאן כותבים את השם" maxlength="40"><small id="nameH" class="bad" role="status" hidden></small></label>
 <label>‏התפקיד שלי<input id="r1" dir="ltr" placeholder="כאן כותבים את התפקיד" maxlength="44"><small id="r1H" class="bad" hidden></small></label>
-<label>‏הנייד שלי<input id="mobile" dir="ltr" inputmode="tel" placeholder="כאן כותבים את הנייד" maxlength="24"><small id="mobileH" class="bad" hidden></small></label>
+<label>‏הנייד שלי<input id="mobile" dir="ltr" inputmode="tel" placeholder="כאן כותבים את הנייד" maxlength="24"><small id="mobileH" class="bad" role="status" hidden></small></label>
+<div class="cta"><button type="submit" class="big" id="next" disabled></button><p id="msg" role="status"></p></div></div>
 <div id="show"><h3 id="showT">‏כך זה ייראה במייל שלך</h3><div class="mail ghost" id="mail"><div class="mh" aria-hidden="true">‏אל: <b>‏לקוח לדוגמה</b><br>‏נושא: <b>‏הקובץ שביקשת</b></div><p class="mb" aria-hidden="true">‏היי, הקובץ מצורף. יום טוב!</p><div id="v" dir="ltr"></div></div><p class="tip" id="tip" role="status" hidden></p><div class="lv"><p id="live" role="status"></p><button type="button" class="t" id="again" hidden>‏להפעיל שוב</button></div></div>
-<button type="submit" class="big" id="next" disabled></button><p id="msg" role="status"></p>
 <details><summary>‏רוצה לשנות עוד משהו?</summary>
 <label>‏תפקיד שני<input id="r2" dir="ltr" placeholder="Team Lead" maxlength="44"></label>
 <label>‏השם שמופיע בתוך הלוגו<input id="short" dir="ltr" placeholder="Shiran" maxlength="16"><small id="shortH" class="bad" hidden></small></label>
-<label>‏טלפון במשרד<input id="phone" dir="ltr" value="+972-3-5502202"></label><label>‏אתר החברה<input id="site" dir="ltr" value="https://www.nogamy.co.il/"></label><label>‏לינקדאין של החברה<input id="linkedin" dir="ltr" value="https://www.linkedin.com/company/nogamy/"></label></details></form></section>
+<label>‏טלפון במשרד<input id="phone" dir="ltr" inputmode="tel" value="+972-3-5502202" maxlength="24"><small id="phoneH" class="bad" role="status" hidden></small></label><label>‏אתר החברה<input id="site" dir="ltr" value="https://www.nogamy.co.il/"></label><label>‏לינקדאין של החברה<input id="linkedin" dir="ltr" value="https://www.linkedin.com/company/nogamy/"></label></details></form></section>
 <section id="s2" hidden><p class="ok" id="okT">‏✓ החתימה כבר הועתקה. לא צריך להעתיק כלום, רק להדביק.</p>
-<div id="ask"><h2>‏איך נראה המייל שלך?</h2><p class="lead">‏לוחצים על התמונה שדומה, וההוראות נפתחות מתחת.</p><div class="two"><button class="pick" id="kc" aria-pressed="false"><svg></svg><span>‏יש למעלה <em>‏שליחה/קבלה</em></span></button><button class="pick" id="kn" aria-pressed="false"><svg></svg><span>‏אין <em>‏שליחה/קבלה</em>, או שזה בדפדפן</span></button></div></div>
+<div id="ask"><h2>‏איך נראה המייל שלך?</h2><p class="lead">‏לוחצים על התמונה שדומה, ורואים איך מדביקים.</p><div class="two"><button class="pick" id="kc" aria-pressed="false"><svg></svg><span>‏יש למעלה <em>‏שליחה/קבלה</em></span></button><button class="pick" id="kn" aria-pressed="false"><svg></svg><span>‏אין <em>‏שליחה/קבלה</em>, או שזה בדפדפן</span></button></div></div>
 <div id="res" hidden><h2 id="resT">‏מדביקים</h2><ol class="do" id="do"></ol>
 <p class="ok" style="margin-top:26px">‏זהו. שלחו לעצמכם מייל, והלוגו יהפוך לשם שלכם.</p>
-<details class="help" id="help"><summary>‏לא הצליח?</summary><div id="nw"><h3>‏הכפתור "שמור" אפור</h3><p>‏חסר שם לחתימה, במספר 2.</p><h3>‏החתימה לא מופיעה במייל חדש</h3><p>‏צריך לסמן את שתי התיבות, במספר 4.</p></div><div id="other"><h3>‏המסך נראה אחרת מהציורים</h3><p>‏לוחצים למעלה על התמונה השנייה.</p></div>
+<details class="help" id="help"><summary>‏לא הצליח?</summary><div id="nw"><h3>‏הכפתור "שמור" אפור</h3><p>‏חסר שם לחתימה, במספר 2.</p><h3>‏החתימה לא מופיעה במייל חדש</h3><p>‏צריך לסמן את שתי התיבות, במספר 4.</p></div><div id="other"><h3>‏המסך נראה אחרת מהציורים</h3><p>‏לוחצים על "המייל שלי נראה אחרת", ובוחרים בתמונה השנייה.</p></div>
 <h3>‏הטקסט הופיע, אבל הלוגו לא</h3><p id="droid" hidden>‏בחלק מהטלפונים אאוטלוק מציג רק את הפרטים, וזה בסדר. במחשב הלוגו יופיע ויזוז.</p><p id="pcl">‏שומרים את הלוגו במחשב. בחתימה מוחקים את הריבוע הריק, לוחצים על סמל התמונה ובוחרים את הלוגו ששמרתם.</p><button class="t" id="dl">‏שמירת הלוגו</button>
 <h3>‏הסמלים הקטנים חסרים</h3><p>‏אפשר להסתדר בלעדיהם. מי שרוצה מוסיף אותם באותה דרך.</p><button class="t" id="d1">‏סמל האתר</button> <button class="t" id="d2">‏סמל לינקדאין</button>
 <h3>‏עדיין לא עובד</h3><p>‏כתבו למי ששלח לכם את הדף, ונסתדר יחד.</p></details></div>
-<button class="t" data-to="1">‏חזרה</button></section>
+<button type="button" class="t" id="re" hidden>‏המייל שלי נראה אחרת</button><button class="t" data-to="1">‏חזרה</button></section>
 </main>
 <script>/* Nogamy animated signature engine. Pure canvas, no dependencies. Works in the browser and in Node. */
 (function(root){
@@ -318,7 +328,7 @@ const field=(y,lab,i)=>t(318,y,lab,{a:'start',b:1,z:13})+r(22,y+6,296,25,'#fff',
 // a step: c=[x,y] move and press, y=[id,text] type, on/off=show or hide, w=wait
 const SC={
  form:{cap:'כותבים שם, תפקיד ונייד',svg:()=>win('החתימה שלי בנוגמי','#07053a','#fff',field(48,'השם שלי','a1')+field(97,'התפקיד שלי','a2')+field(146,'הנייד שלי','a3')+r(22,192,296,36,'#53e8c8',{r:18})+g('done',r(22,192,296,36,'#020043',{r:18}))+t(170,216,'העתקת החתימה שלי',{b:1,z:17,c:'#020043',i:'bt'})),
-  st:[{c:[90,66]},{y:['a1','Shiran Mor']},{c:[90,115]},{y:['a2','Co-CEO']},{c:[90,164]},{y:['a3','050-•••••••']},{cap:'לוחצים על הכפתור הירוק, והחתימה מועתקת לבד'},{c:[170,212],w:250},{on:'done',set:['bt','✓ החתימה הועתקה','#fff'],w:1700}]},
+  st:[{c:[90,66]},{y:['a1','Shiran Mor']},{c:[90,115]},{y:['a2','Co-CEO']},{c:[90,164]},{y:['a3','050•••••••']},{cap:'לוחצים על הכפתור הירוק, והחתימה מועתקת לבד'},{c:[170,212],w:250},{on:'done',set:['bt','✓ החתימה הועתקה','#fff'],w:1700}]},
  pick:(k)=>({cap:'בוחרים את התמונה שדומה למייל שלך',svg:()=>win('איך נראה המייל שלך?','#07053a','#fff',[[178,'#1f4e9c','יש שליחה/קבלה'],[16,'#dfeafa','אין שליחה/קבלה']].map(([x,c,s],i)=>r(x,44,146,108,'#fff',{s:L,r:10})+g(i?'pn':'pc',r(x,44,146,108,'none',{s:V,k:4,r:10}))+r(x+10,54,126,16,c,{r:4})+(i?'':r(x+38,74,70,16,'#fff',{s:V,k:2})+t(x+73,86,'שליחה/קבלה',{z:11,b:1}))+lines(x+134,i?82:98,i?[60,46,54]:[60,46])+t(x+73,142,s,{b:1,z:13})).join('')+(k==='new'?g('go',r(60,172,220,38,'#53e8c8',{r:19})+t(170,197,'פתיחת מסך החתימות',{b:1,z:17,c:'#020043'})):'')),
   st:k==='new'?[{c:[89,110]},{on:'pn',w:350},{cap:'לוחצים על פתיחת מסך החתימות'},{on:'go',w:500},{c:[170,194],w:700}]:[{c:[251,110]},{on:'pc',w:1100}]}),
  new:{cap:'מוסיפים חתימה ונותנים לה שם כלשהו',svg:()=>win('חתימות','#dfeafa','#2b2950',r(196,38,126,25,V)+t(259,55,'הוספת חתימה +',{c:'#fff',b:1})+g('box',r(18,70,304,23,'#fff',{s:L})+t(312,86,'שם:',{a:'start',z:13,c:'#6a6890'})+t(282,86,'',{a:'start',b:1,i:'nm'})+r(18,99,304,86,'#fff',{s:L})+tick('k1',303,193)+t(296,207,'הודעות חדשות',{a:'start',z:12.5})+tick('k2',185,193)+t(178,207,'תשובות והעברות',{a:'start',z:12.5})+r(18,196,64,30,V)+t(50,216,'שמור',{c:'#fff',b:1}))+g('sg',sig(26,100))+keys+g('ok',r(70,104,200,44,'#020043',{r:12})+t(170,132,'✓ נשמר',{c:'#fff',b:1,z:19}))),
@@ -366,10 +376,14 @@ const tel=s=>{s=s.trim();let d=s.replace(/[^\d+]/g,'').replace(/^(\+|00)9720?/,'
 const MAC=/Mac/.test(navigator.platform||'')&&!navigator.maxTouchPoints;const PHONE=/Android|iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.platform||'')&&navigator.maxTouchPoints>1,ONE=MAC||PHONE;let kind=MAC?'mac':PHONE?'phone':'';
 const person=()=>({name:$('name').value.trim().replace(/\s+/g,' '),roles:[$('r1').value.trim(),$('r2').value.trim()].filter(Boolean),phone:tel($('phone').value),mobile:tel($('mobile').value),site:$('site').value.trim(),linkedin:$('linkedin').value.trim()});
 let cur=null,cache=null,run=0,timer,own=false,step=1;
+let badTel='';
+// phone boxes take digits only (and one leading +). Dashes and spaces of a pasted number go quietly, anything else is refused with a note
+const digits=e=>{const i=e.target,v=i.value,cl=x=>x.replace(/[^\d+]/g,'').replace(/(?!^)\+/g,''),n=cl(v),c=cl(v.slice(0,i.selectionStart)).length;badTel=/[^\d\s()+.\u200e\u200f\u2010-\u2015-]/.test(v)||/[-+.()]/.test(e.inputType==='insertText'&&e.data||'')&&n.length<v.length&&!(e.data==='+'&&n[0]==='+'&&v[0]==='+')?i.id:'';if(n!==v){i.value=n;i.setSelectionRange(c,c)}};
+for(const i of['mobile','phone'])$(i).addEventListener('input',digits);
 const note=(id,t)=>{$(id).textContent=t;$(id).hidden=!t},P=PICS([MAC?'Cmd':'Ctrl']);
 function check(){const n=$('name').value.trim(),s=$('short').value.trim(),m=$('mobile').value.replace(/\D/g,''),few=m&&m.length<9;
  note('nameH',HEB.test(n)?'‏צריך אותיות אנגליות, למשל Shiran Mor':n&&!/[A-Za-z]/.test(plain(n))?'‏צריך שם באותיות אנגליות':'');note('shortH',s&&!anim(s)?'‏צריך אותיות אנגליות':'');
- note('r1H',HEB.test($('r1').value+$('r2').value)?'‏עדיף באנגלית, למשל BI Developer':'');note('mobileH',few&&document.activeElement!==$('mobile')?'‏חסרות ספרות במספר':'');
+ note('r1H',HEB.test($('r1').value+$('r2').value)?'‏עדיף באנגלית, למשל BI Developer':'');const D='‏כאן כותבים רק מספרים';note('phoneH',badTel==='phone'?D:'');note('mobileH',badTel==='mobile'?D:few&&document.activeElement!==$('mobile')?'‏חסרות ספרות במספר':'');
  return!n?'‏קודם כותבים שם':!$('nameH').hidden?'‏השם צריך להיות באנגלית':!$('r1').value.trim()?'‏עכשיו כותבים תפקיד':!anim(s)?'‏חסר השם שבתוך הלוגו':few?'‏חסרות ספרות בנייד':''}
 function lock(){cur=null;for(const i of['dl','d1','d2'])$(i).disabled=true;paint()}
 let pct=0,bu='',demoTip=true;
@@ -379,7 +393,7 @@ for(const t of['click','contextmenu','dragstart'])$('mail').addEventListener(t,t
 document.addEventListener('copy',e=>{const s=getSelection();if(step<2&&(s.isCollapsed&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)||s.containsNode($('v'),true)))tip(e)});
 // a fresh copy each time, so the show starts from its first moment
 const play=p=>{if(bu)URL.revokeObjectURL(bu);bu=URL.createObjectURL(new Blob([cache.sharp],{type:'image/gif'}));draw(p,bu)};
-function paint(){const m=check();$('showT').textContent=$('name').value.trim()?'‏כך זה ייראה במייל שלך':'‏דוגמה: כך זה נראה אצל שירן';if(!$('name').value.trim()!==demoTip)$('tip').hidden=true;$('again').hidden=!cur;$('live').textContent=cur?'‏זו החתימה שלך, עם אותה תנועה':m?$('name').value.trim()?'‏ממלאים את הפרטים, והחתימה תזוז כאן עם השם שלך':'‏זו דוגמה. כותבים את הפרטים, והחתימה שלך תופיע כאן':`‏האנימציה שלך מתכוננת... ${pct}%`;const g=$('next');g.disabled=!!m||!cur;g.textContent=m||(cur?'‏העתקת החתימה שלי':`‏החתימה שלך מתכוננת... ${pct}%`);
+function paint(){const m=check();$('showT').textContent=$('name').value.trim()?'‏כך זה ייראה במייל שלך':'‏דוגמה:';if(!$('name').value.trim()!==demoTip)$('tip').hidden=true;$('again').hidden=!cur;$('live').textContent=cur?'‏זו החתימה שלך, עם אותה תנועה':m?$('name').value.trim()?'‏ממלאים את הפרטים, והחתימה תזוז כאן עם השם שלך':'‏זו דוגמה. כותבים את הפרטים, והחתימה שלך תופיע כאן':`‏האנימציה שלך מתכוננת... ${pct}%`;const g=$('next');g.disabled=!!m||!cur;g.textContent=m||(cur?'‏העתקת החתימה שלי':`‏החתימה שלך מתכוננת... ${pct}%`);
  $('kc').setAttribute('aria-pressed',kind==='classic');$('kn').setAttribute('aria-pressed',kind==='new')}
 function draw(p,src){$('v').innerHTML=Sig.sigHTML(p,{src,w:184,h:138,icons:IU})}
 function changed(){const id=++run;clearTimeout(timer);const m=check(),p=person();lock();$('mail').classList.toggle('ghost',!!m&&!!p.name);
@@ -399,23 +413,28 @@ const DO={classic:()=>L('c2','‏פותחים מייל חדש, לוחצים על
  new:()=>`<li><b>1. לוחצים כאן</b><a class="big go" target="_blank" rel="noopener" href="https://outlook.cloud.microsoft/mail/options/accounts-category/signatures-subcategory">‏פתיחת מסך החתימות</a><small>‏נפתח בדפדפן. החתימה תופיע גם בתוכנה.</small></li>`+L('n3','2. במסך שנפתח, לפי המספרים','Add signature, name, Ctrl+V, check both, Save'),
  phone:()=>L('p1','‏באפליקציית אאוטלוק לוחצים על העיגול שלך, ואז על גלגל השיניים','Settings')+L('p2','‏נכנסים לחתימה, מוחקים מה שכתוב, לוחצים לחיצה ארוכה ומדביקים','Signature, Paste'),
  mac:()=>L('m1','‏בתפריט Outlook: הגדרות, ואז חתימות','Outlook, Settings, Signatures')+L('m2','‏לוחצים על פלוס ומדביקים','Cmd+V')};
-const how=()=>{$('res').hidden=!kind;$('ask').hidden=ONE;$('other').hidden=ONE;if(kind){$('do').innerHTML=DO[kind]();$('nw').hidden=kind!=='new'}};
+const how=()=>{$('res').hidden=!kind;$('ask').hidden=!!kind;$('re').hidden=!kind||ONE;$('other').hidden=ONE;if(kind){$('do').innerHTML=DO[kind]();$('nw').hidden=kind!=='new'}};
 function go(n){step=n;for(const i of[1,2])$('s'+i).hidden=i!==n;[...$('p').children].forEach((e,i)=>e.classList.toggle('on',i<n));$('msg').textContent='';if(n===2)how();film();
  try{scrollTo(0,0)}catch(e){}if(n===1&&cur)play(cur.p)}
 $('again').onclick=()=>cur&&play(cur.p);for(const b of document.querySelectorAll('[data-to]'))b.onclick=()=>go(+b.dataset.to);
 $('kc').innerHTML=P.classic+$('kc').querySelector('span').outerHTML;$('kn').innerHTML=P.fresh+$('kn').querySelector('span').outerHTML;
-for(const[i,k]of[['kc','classic'],['kn','new']])$(i).onclick=()=>{kind=k;paint();how();film();$('res').scrollIntoView({behavior:'smooth',block:'start'})};
+for(const[i,k]of[['kc','classic'],['kn','new']])$(i).onclick=()=>{kind=k;paint();how();film();try{scrollTo(0,0)}catch(e){}};
 const send=async()=>{const c=cur;if(!c)return;
  try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([Sig.sigHTML(c.p,{src:c.uri,w:184,h:138,icons:IU})],{type:'text/html'}),'text/plain':new Blob([Sig.text(c.p)],{type:'text/plain'})})]);go(2)}
  catch(e){draw(c.p,c.uri);$('mail').classList.add('sel');const r=document.createRange();r.selectNodeContents($('v'));const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(x){}$('mail').classList.remove('sel');
   if(ok)go(2);else{play(c.p);$('msg').textContent='‏ההעתקה נחסמה. פתחו את הדף ב-Edge או ב-Chrome ונסו שוב.'}}};
 $('dl').onclick=()=>cur&&save(cur.light,`nogamy-${slug(cur.a)}.gif`,'image/gif');$('d1').onclick=()=>save(IB.site,'icon-site.png','image/png');$('d2').onclick=()=>save(IB.linkedin,'icon-linkedin.png','image/png');
 $('f').addEventListener('input',e=>{const t=e.target.id;if(t==='short')own=!!$('short').value.trim();if(t==='name'&&!own){const w=$('name').value.trim().split(/\s+/)[0]||'';$('short').value=HEB.test(w)?'':w.slice(0,16)}changed()});
-$('mobile').addEventListener('blur',()=>{$('mobile').value=tel($('mobile').value);changed()});$('f').addEventListener('submit',e=>{e.preventDefault();if(!$('next').disabled)send()});
+for(const i of['mobile','phone'])$(i).addEventListener('blur',()=>{badTel='';$(i).value=tel($(i).value);changed()});$('f').addEventListener('submit',e=>{e.preventDefault();if(!$('next').disabled)send()});
 $('phone_').hidden=!PHONE;if(PHONE){$('other').hidden=true;$('droid').hidden=false;$('pcl').hidden=$('dl').hidden=true}
-const D=Demo($('demo'),{pics:P,gif:()=>demoG?URL.createObjectURL(new Blob([demoG],{type:'image/gif'})):STILL}),WIDE=matchMedia('(min-width:1040px)');
-// wide screens: beside the form, always in view. Narrow ones: above it, then next to the paste instructions
-function film(){const d=$('demo');if(WIDE.matches||step===1)$('s1').before(d);else $('resT').after(d);D.show(step===1?ONE?'one:'+kind:'form1':kind)}WIDE.addEventListener('change',film);film();
+const D=Demo($('demo'),{pics:P,gif:()=>demoG?URL.createObjectURL(new Blob([demoG],{type:'image/gif'})):STILL}),WIDE=matchMedia('(min-width:760px)');
+// wide screens: beside the form, always in view. Narrow ones: under the green button, then next to the paste instructions
+function film(){const d=$('demo');if(WIDE.matches)$('s1').before(d);else if(step===1)$('msg').after(d);else $('resT').after(d);D.show(step===1?ONE?'one:'+kind:'form1':kind)}WIDE.addEventListener('change',film);film();
+$('logo').innerHTML=SHAPES.mark.p.map(([d,c])=>`<path d="${d}" fill="${c}" fill-rule="evenodd"/>`).join('')+['word','the','data','people'].map(k=>`<path d="${SHAPES[k]}" fill="#fff" fill-rule="evenodd"/>`).join('');{const b=$('logo').getBBox();$('logo').setAttribute('viewBox',[b.x-.3,b.y-.3,b.width+.6,b.height+.6].join(' '))}
+// light or dark: starts from the computer's own setting, a choice made here is remembered
+const DARK=matchMedia('(prefers-color-scheme:dark)'),root=document.documentElement,theme=()=>{const t=root.style.colorScheme||(DARK.matches?'dark':'light');for(const b of document.querySelectorAll('[data-th]'))b.setAttribute('aria-pressed',b.dataset.th===t)};
+for(const b of document.querySelectorAll('[data-th]'))b.onclick=()=>{root.style.colorScheme=b.dataset.th;try{localStorage.setItem('theme',b.dataset.th)}catch(e){}theme()};DARK.addEventListener('change',theme);theme();
+$('re').onclick=()=>{kind='';paint();how();film();try{scrollTo(0,0)}catch(e){}};
 $('pre').hidden=true;$('s1').hidden=false;changed();
 }
 </script></body></html>
